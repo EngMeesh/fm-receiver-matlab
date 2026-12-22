@@ -1,0 +1,39 @@
+Center_MHz,Tuned_MHz,Offset_kHz,Listening_summary,Classification
+89,88.0,-1000,Music with noise,Distinct program
+89,88.6,-400,Noise only,Unconfirmed
+89,89.9,900,Clear Quran recitation,Distinct program
+91,89.9,-1100,Clear Quran recitation,Distinct program
+91,91.6,600,Clear music,Distinct program
+91,92.0,1000,Clear speech,Distinct program
+93,92.0,-1000,Clear speech,Distinct program
+93,92.3,-700,Faint music under noise,Unconfirmed
+93,92.6,-400,Faint music under noise,Unconfirmed
+93,93.3,300,Faint music under noise,Unconfirmed
+95,94.3,-700,Clear music,Distinct program
+95,95.0,0,Speech and singing with noise,Unconfirmed
+95,95.3,300,Clear singing,Distinct program
+95,96.1,1100,Speech and singing with noise,Unconfirmed
+97,96.1,-900,Speech and music with noise,Unconfirmed
+97,96.3,-700,Speech and music with noise,Unconfirmed
+97,97.0,0,Clear singing,Distinct program
+97,97.3,300,Overlapping speech with noise,Unconfirmed
+97,98.1,1100,Clear music,Distinct program
+99,98.1,-900,Clear music,Distinct program
+99,99.0,0,Music with slight noise,Distinct program
+99,100.0,1000,Speech and music with noise,Unconfirmed
+101,100.0,-1000,Speech and music with noise,Unconfirmed
+101,101.0,0,Clear singing,Distinct program
+101,102.0,1000,Clear singing,Distinct program
+103,102.0,-1000,Clear singing,Distinct program
+103,103.0,0,Clear singing,Distinct program
+103,103.7,700,Advertisements and news,Unconfirmed
+103,104.0,1000,News and singing with noise,Unconfirmed
+105,104.0,-1000,News and singing with noise,Unconfirmed
+105,104.6,-400,News and singing with noise,Unconfirmed
+105,105.0,0,"News, singing and advertisements with noise",Unconfirmed
+105,105.5,500,Noisy music,Distinct program
+105,105.7,700,Noisy advertisements,Distinct program
+107,106.6,-400,Clear news,Distinct program
+107,106.9,-100,News and overlapping speech,Unconfirmed
+107,107.7,700,Clear news,Distinct program
+107,108.0,1000,Overlapping news with slight noise,Unconfirmed

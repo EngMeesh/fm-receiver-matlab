@@ -1,6 +1,6 @@
 # FM receiver and spectrum analysis in MATLAB
 
-**Meshal Alamri** · Electrical Engineering · King Abdulaziz University
+
 
 Can a peak in an FM spectrum tell you what you will hear? At **88.6 MHz** I saw activity but heard only noise. At **89.9 MHz** I heard clear Quran recitation in two separate recordings. I used a MATLAB receiver to compare the spectrum with the audio I could actually recover.
 
